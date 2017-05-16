@@ -6,3 +6,5 @@ Welcome to the Blog wiki!
 快报：GIF图；
 
 http://kuaibao.qq.com/s/20170515C0A6QJ00?refer=cyshare_recomnews
+
+http://kuaibao.qq.com/s/MEDIANEWSLIST?chlid=5012125
