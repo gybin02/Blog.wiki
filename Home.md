@@ -1,6 +1,6 @@
 Welcome to the Blog wiki!
 
-![Image](http://inews.gtimg.com/newsapp_match/0/1074219237/0  =1024x300)
+![Image](http://inews.gtimg.com/newsapp_match/0/1074219237/0)
 
 
 快报：GIF图；
